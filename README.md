@@ -1,30 +1,30 @@
 # 👋 Hi, I'm Delane Nyaruni
 
-###  Systems Engineer
+### Software Engineer | Backend Systems Architect
 
-I create fullstack robust software solutions across **mobile, desktop, and web platforms**, integrating scalable backend systems, databases, secure APIs, and intelligent robotic automation systems.
+I engineer robust, full-stack software solutions across **web, desktop, and mobile platforms**, combining scalable backend architectures, database engineering, secure APIs, artificial intelligence, and intelligent automation systems.
 
 ### Technical Expertise
 
-- **Backend Systems:** Scalable architectures, microservices, database integration, RESTful APIs, and distributed processing.
-- **Application Engineering:** End-to-end architecture, cross-platform development, and modular software design.
-- **Frontend & Geospatial Applications:** Responsive interfaces, interactive dashboards, geolocation services, mapping integrations, and GPS-based geofencing.
-- **Artificial Intelligence:** AI-driven workflows, computer vision, predictive analytics, and intelligent decision-support systems.
-- **Cybersecurity:** Security assessments, vulnerability analysis, infrastructure auditing, and automated defense mechanisms.
-- **Data Mining & Engineering:** Data extraction, cleaning and sanitization, web crawling, data pipelines, and analytics.
-- **Cloud & Infrastructure:** Cloud architecture, CI/CD, containerized deployments, distributed environments, and database administration.
+- **Backend Systems:** Scalable architectures, microservices, database engineering, RESTful APIs, and distributed processing.
+- **Application Engineering:** End-to-end system architecture, cross-platform development, and modular software design.
+- **Frontend & Geospatial Engineering:** Responsive interfaces, interactive dashboards, geolocation services, mapping integrations, and GPS-based geofencing.
+- **Artificial Intelligence:** AI-driven workflows, machine learning, computer vision, predictive analytics, and intelligent decision-support systems.
+- **Cybersecurity:** Security assessments, vulnerability analysis, infrastructure auditing, and automated security mechanisms.
+- **Data Mining & Engineering:** Data extraction, sanitization, web crawling, ETL pipelines, and analytical processing.
+- **Cloud & Infrastructure:** Cloud architecture, CI/CD, containerization, distributed environments, and database administration.
 - **Systems Automation:** Workflow orchestration, background scheduling, third-party integrations, and business process automation.
 
 ### Languages & Technologies
 
 **Programming Languages:**  
-Python · JavaScript · TypeScript · Java · Kotlin · C · SQL · PHP · Bash
+Python · JavaScript · TypeScript · Java · Kotlin · C · SQL · Bash
 
 **Frameworks & Development Tools:**  
-Django · React · Node.js · Flask · Bootstrap · Git · PostgreSQL · MySQL · MongoDB · WordPress
+Django · Flask · React · Node.js · Bootstrap · Git · PostgreSQL · MySQL · MongoDB · WordPress
 
-**Financial & Algorithmic Scripting:**  
-Pine Script (TradingView) · MQL5 (MetaTrader)
+**Financial & Algorithmic Engineering:**  
+Pine Script (TradingView) · MQL5 (MetaTrader) · Python-based Machine Learning
 
 ### 🌐 Connect With Me
 
@@ -35,4 +35,4 @@ Pine Script (TradingView) · MQL5 (MetaTrader)
 
 ---
 
-*NinesoftLabs · intelligent solutions.*
+*NinesoftLabs · Intelligent Solutions.*
