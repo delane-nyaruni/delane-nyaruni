@@ -23,7 +23,7 @@ Python · JavaScript · TypeScript · Java · Kotlin · C · SQL · Bash
 **Frameworks & Development Tools:**  
 Django · Flask · TypeScript-React · Node.js · Bootstrap · Git · WordPress
 
-**Database Administration:** 
+**Database Administration:**  
 PostgreSQL · MySQL · MongoDB · SQLite · IndexDB 
 
 **Financial & Algorithmic Engineering:**  
