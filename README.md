@@ -21,7 +21,10 @@ I engineer robust, full-stack software solutions across **web, desktop, and mobi
 Python · JavaScript · TypeScript · Java · Kotlin · C · SQL · Bash
 
 **Frameworks & Development Tools:**  
-Django · Flask · TypeScript-React · Node.js · Bootstrap · Git · PostgreSQL · MySQL · MongoDB · WordPress
+Django · Flask · TypeScript-React · Node.js · Bootstrap · Git · WordPress
+
+**Database Administration:** 
+PostgreSQL · MySQL · MongoDB · SQLite · IndexDB 
 
 **Financial & Algorithmic Engineering:**  
 Pine Script (TradingView) · MQL5 (MetaTrader) · Python-based Machine Learning
