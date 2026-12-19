@@ -16,7 +16,7 @@ I engineer robust, full-stack software solutions across **web, desktop, and mobi
 - **Systems Automation:** Workflow orchestration, background scheduling, third-party integrations, and business process automation.
 
 ### Languages & Technologies
-
+---
 **Programming Languages:**  
 Python · JavaScript · TypeScript · Java · Kotlin · C · SQL · Bash
 
@@ -36,6 +36,3 @@ Pine Script (TradingView) · MQL5 (MetaTrader) · Python-based Machine Learning
 - **Dev.to:** [@delane_nyaruni](https://dev.to/delane_nyaruni)
 - **Portfolio:** [delane-nyaruni.github.io](https://delane-nyaruni.github.io/)
 
----
-
-*NinesoftLabs · Intelligent Solutions.*
