@@ -5,7 +5,7 @@
 I engineer robust, full-stack software solutions across **web, desktop, and mobile platforms**, combining scalable backend architectures, database engineering, secure APIs, artificial intelligence, and intelligent automation systems.
 
 ### Technical Expertise
-
+---
 - **Backend Systems:** Scalable architectures, microservices, database engineering, RESTful APIs, and distributed processing.
 - **Application Engineering:** End-to-end system architecture, cross-platform development, and modular software design.
 - **Frontend & Geospatial Engineering:** Responsive interfaces, interactive dashboards, geolocation services, mapping integrations, and GPS-based geofencing.
